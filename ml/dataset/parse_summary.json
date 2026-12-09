@@ -1,0 +1,38 @@
+{
+  "reports_dir": "C:\\Users\\POORANI\\OneDrive\\Desktop\\zentra\\multidisciplinary2.runs",
+  "discovered_report_count": 733,
+  "report_type_counts": {
+    "bus_skew": 61,
+    "clock_utilization": 61,
+    "control_sets": 61,
+    "drc": 122,
+    "io": 61,
+    "methodology_drc": 61,
+    "power": 61,
+    "route_status": 61,
+    "timing_summary": 61,
+    "utilization": 123
+  },
+  "stage_counts": {
+    "optimized": 61,
+    "placed": 183,
+    "routed": 427,
+    "synthesis": 62
+  },
+  "parse_status_counts": {
+    "needs_review": 94,
+    "parsed": 639
+  },
+  "expected_output_count": 697,
+  "unmatched_report_count": 36,
+  "consolidated_record_count": 59,
+  "review_record_count": 59,
+  "dataset_csv": "C:\\Users\\POORANI\\OneDrive\\Desktop\\zentra\\ml\\dataset\\vlsi_metrics.csv",
+  "audit_jsonl": "C:\\Users\\POORANI\\OneDrive\\Desktop\\zentra\\ml\\dataset\\report_audit.jsonl",
+  "limitations": [
+    "Rows are consolidated only by exact run-folder and Vivado design-name matches.",
+    "Files not declared by adjacent gen_run.xml metadata are retained in the audit but excluded from consolidated rows.",
+    "Timing targets remain empty when timing reports do not provide constrained WNS/TNS or a labeled data-path delay.",
+    "Low- or medium-confidence power values are retained for provenance but excluded from model training."
+  ]
+}

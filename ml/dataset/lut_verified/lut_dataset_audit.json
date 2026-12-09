@@ -1,0 +1,472 @@
+{
+  "source_dataset": "C:\\Users\\aathi\\Desktop\\zentra\\zentra\\ml\\dataset\\source_rebuild\\vlsi_metrics.csv",
+  "reports_dir": "C:\\Users\\aathi\\Desktop\\zentra\\zentra\\multidisciplinary2.runs",
+  "output_dataset": "C:\\Users\\aathi\\Desktop\\zentra\\zentra\\ml\\dataset\\lut_verified\\vlsi_metrics.csv",
+  "target": "lut_placed",
+  "target_definition": "Slice LUTs Used in the Vivado fully placed utilization report",
+  "target_unit": "LUTs",
+  "feature_columns": [
+    "architecture",
+    "adder_type",
+    "bit_width"
+  ],
+  "source_record_count": 59,
+  "verified_training_record_count": 53,
+  "excluded_record_count": 6,
+  "lut_source_verified_count": 53,
+  "lut_source_unverified_count": 6,
+  "lut_value_match_count": 58,
+  "lut_value_mismatch_count": 0,
+  "distinct_input_configuration_count": 50,
+  "repeated_input_configurations": [
+    {
+      "architecture": "Array",
+      "adder_type": "PPA",
+      "bit_width": "8",
+      "record_count": 4
+    }
+  ],
+  "lut_target_range": {
+    "minimum": 2.0,
+    "maximum": 100.0
+  },
+  "exclusion_reason_counts": {
+    "required inference features are missing": 5,
+    "target value is missing or invalid": 1
+  },
+  "excluded_records": [
+    {
+      "run_id": "am_cla_8",
+      "design_name": "array_multiplier",
+      "reason": "required inference features are missing",
+      "lut_source_verification": {
+        "run_id": "am_cla_8",
+        "design_name": "array_multiplier",
+        "verified": false,
+        "lut_value_matches_report": true,
+        "report_path": "am_cla_8/impl_1/array_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 78.0,
+        "report_lut_placed": 78.0,
+        "reason": "bit_width is missing or ambiguous in source metadata"
+      }
+    },
+    {
+      "run_id": "am_csla_4",
+      "design_name": "array_multiplier",
+      "reason": "required inference features are missing",
+      "lut_source_verification": {
+        "run_id": "am_csla_4",
+        "design_name": "array_multiplier",
+        "verified": false,
+        "lut_value_matches_report": true,
+        "report_path": "am_csla_4/impl_1/array_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 16.0,
+        "report_lut_placed": 16.0,
+        "reason": "adder_type is missing or ambiguous in source metadata"
+      }
+    },
+    {
+      "run_id": "am_ksa_4",
+      "design_name": "array_multiplier",
+      "reason": "target value is missing or invalid",
+      "lut_source_verification": {
+        "run_id": "am_ksa_4",
+        "design_name": "array_multiplier",
+        "verified": false,
+        "lut_value_matches_report": false,
+        "report_path": null,
+        "dataset_lut_placed": null,
+        "report_lut_placed": null,
+        "reason": "placed utilization report association is missing or ambiguous"
+      }
+    },
+    {
+      "run_id": "br_cla_8",
+      "design_name": "array_multiplier",
+      "reason": "required inference features are missing",
+      "lut_source_verification": {
+        "run_id": "br_cla_8",
+        "design_name": "array_multiplier",
+        "verified": false,
+        "lut_value_matches_report": true,
+        "report_path": "br_cla_8/impl_1/array_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 78.0,
+        "report_lut_placed": 78.0,
+        "reason": "bit_width is missing or ambiguous in source metadata"
+      }
+    },
+    {
+      "run_id": "br_csla_4",
+      "design_name": "braun_multiplier",
+      "reason": "required inference features are missing",
+      "lut_source_verification": {
+        "run_id": "br_csla_4",
+        "design_name": "braun_multiplier",
+        "verified": false,
+        "lut_value_matches_report": true,
+        "report_path": "br_csla_4/impl_1/braun_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 16.0,
+        "report_lut_placed": 16.0,
+        "reason": "adder_type is missing or ambiguous in source metadata"
+      }
+    },
+    {
+      "run_id": "br_csla_8",
+      "design_name": "braun_multiplier",
+      "reason": "required inference features are missing",
+      "lut_source_verification": {
+        "run_id": "br_csla_8",
+        "design_name": "braun_multiplier",
+        "verified": false,
+        "lut_value_matches_report": true,
+        "report_path": "br_csla_8/impl_1/braun_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 77.0,
+        "report_lut_placed": 77.0,
+        "reason": "adder_type is missing or ambiguous in source metadata"
+      }
+    }
+  ],
+  "parser_report_audit": "C:\\Users\\aathi\\Desktop\\zentra\\zentra\\ml\\dataset\\source_rebuild\\report_audit.jsonl",
+  "parser_summary": {
+    "reports_dir": "C:\\Users\\aathi\\Desktop\\zentra\\zentra\\multidisciplinary2.runs",
+    "discovered_report_count": 733,
+    "report_type_counts": {
+      "bus_skew": 61,
+      "clock_utilization": 61,
+      "control_sets": 61,
+      "drc": 122,
+      "io": 61,
+      "methodology_drc": 61,
+      "power": 61,
+      "route_status": 61,
+      "timing_summary": 61,
+      "utilization": 123
+    },
+    "stage_counts": {
+      "optimized": 61,
+      "placed": 183,
+      "routed": 427,
+      "synthesis": 62
+    },
+    "parse_status_counts": {
+      "needs_review": 94,
+      "parsed": 639
+    },
+    "expected_output_count": 697,
+    "unmatched_report_count": 36,
+    "consolidated_record_count": 59,
+    "review_record_count": 59,
+    "dataset_csv": "C:\\Users\\aathi\\Desktop\\zentra\\zentra\\ml\\dataset\\source_rebuild\\vlsi_metrics.csv",
+    "audit_jsonl": "C:\\Users\\aathi\\Desktop\\zentra\\zentra\\ml\\dataset\\source_rebuild\\report_audit.jsonl",
+    "limitations": [
+      "Rows are consolidated only by exact run-folder and Vivado design-name matches.",
+      "Files not declared by adjacent gen_run.xml metadata are retained in the audit but excluded from consolidated rows.",
+      "Timing targets remain empty when timing reports do not provide constrained WNS/TNS or a labeled data-path delay.",
+      "Low- or medium-confidence power values are retained for provenance but excluded from model training."
+    ]
+  },
+  "unmatched_or_unconfirmed_reports": [
+    {
+      "source_path": "br_csa_2/impl_1/array_multiplier_bus_skew_routed.rpt",
+      "expected_output": false,
+      "warnings": [
+        "Report filename is not declared by the adjacent gen_run.xml.",
+        "Report design differs from the adjacent run metadata top module."
+      ]
+    },
+    {
+      "source_path": "br_csa_2/impl_1/array_multiplier_clock_utilization_routed.rpt",
+      "expected_output": false,
+      "warnings": [
+        "Report filename is not declared by the adjacent gen_run.xml.",
+        "Report design differs from the adjacent run metadata top module."
+      ]
+    },
+    {
+      "source_path": "br_csa_2/impl_1/array_multiplier_control_sets_placed.rpt",
+      "expected_output": false,
+      "warnings": [
+        "Report filename is not declared by the adjacent gen_run.xml.",
+        "Report design differs from the adjacent run metadata top module."
+      ]
+    },
+    {
+      "source_path": "br_csa_2/impl_1/array_multiplier_drc_opted.rpt",
+      "expected_output": false,
+      "warnings": [
+        "Report filename is not declared by the adjacent gen_run.xml.",
+        "Report design differs from the adjacent run metadata top module."
+      ]
+    },
+    {
+      "source_path": "br_csa_2/impl_1/array_multiplier_drc_routed.rpt",
+      "expected_output": false,
+      "warnings": [
+        "Report filename is not declared by the adjacent gen_run.xml.",
+        "Report design differs from the adjacent run metadata top module."
+      ]
+    },
+    {
+      "source_path": "br_csa_2/impl_1/array_multiplier_io_placed.rpt",
+      "expected_output": false,
+      "warnings": [
+        "Report filename is not declared by the adjacent gen_run.xml.",
+        "Report design differs from the adjacent run metadata top module."
+      ]
+    },
+    {
+      "source_path": "br_csa_2/impl_1/array_multiplier_methodology_drc_routed.rpt",
+      "expected_output": false,
+      "warnings": [
+        "Report filename is not declared by the adjacent gen_run.xml.",
+        "Report design differs from the adjacent run metadata top module."
+      ]
+    },
+    {
+      "source_path": "br_csa_2/impl_1/array_multiplier_power_routed.rpt",
+      "expected_output": false,
+      "warnings": [
+        "Vivado power confidence is low.",
+        "Reported junction temperature exceeds the report's maximum ambient temperature.",
+        "Report filename is not declared by the adjacent gen_run.xml.",
+        "Report design differs from the adjacent run metadata top module."
+      ]
+    },
+    {
+      "source_path": "br_csa_2/impl_1/array_multiplier_route_status.rpt",
+      "expected_output": false,
+      "warnings": [
+        "Report does not identify a design name.",
+        "Report filename is not declared by the adjacent gen_run.xml."
+      ]
+    },
+    {
+      "source_path": "br_csa_2/impl_1/array_multiplier_timing_summary_routed.rpt",
+      "expected_output": false,
+      "warnings": [
+        "No user-specified timing constraints; WNS/TNS are not available.",
+        "Report filename is not declared by the adjacent gen_run.xml.",
+        "Report design differs from the adjacent run metadata top module."
+      ]
+    },
+    {
+      "source_path": "br_csa_2/impl_1/array_multiplier_utilization_placed.rpt",
+      "expected_output": false,
+      "warnings": [
+        "Report filename is not declared by the adjacent gen_run.xml.",
+        "Report design differs from the adjacent run metadata top module."
+      ]
+    },
+    {
+      "source_path": "br_csa_2/synth_1/array_multiplier_utilization_synth.rpt",
+      "expected_output": false,
+      "warnings": [
+        "Report filename is not declared by the adjacent gen_run.xml.",
+        "Report design differs from the adjacent run metadata top module."
+      ]
+    },
+    {
+      "source_path": "br_csa_4/impl_1/array_multiplier_bus_skew_routed.rpt",
+      "expected_output": false,
+      "warnings": [
+        "Report filename is not declared by the adjacent gen_run.xml.",
+        "Report design differs from the adjacent run metadata top module."
+      ]
+    },
+    {
+      "source_path": "br_csa_4/impl_1/array_multiplier_clock_utilization_routed.rpt",
+      "expected_output": false,
+      "warnings": [
+        "Report filename is not declared by the adjacent gen_run.xml.",
+        "Report design differs from the adjacent run metadata top module."
+      ]
+    },
+    {
+      "source_path": "br_csa_4/impl_1/array_multiplier_control_sets_placed.rpt",
+      "expected_output": false,
+      "warnings": [
+        "Report filename is not declared by the adjacent gen_run.xml.",
+        "Report design differs from the adjacent run metadata top module."
+      ]
+    },
+    {
+      "source_path": "br_csa_4/impl_1/array_multiplier_drc_opted.rpt",
+      "expected_output": false,
+      "warnings": [
+        "Report filename is not declared by the adjacent gen_run.xml.",
+        "Report design differs from the adjacent run metadata top module."
+      ]
+    },
+    {
+      "source_path": "br_csa_4/impl_1/array_multiplier_drc_routed.rpt",
+      "expected_output": false,
+      "warnings": [
+        "Report filename is not declared by the adjacent gen_run.xml.",
+        "Report design differs from the adjacent run metadata top module."
+      ]
+    },
+    {
+      "source_path": "br_csa_4/impl_1/array_multiplier_io_placed.rpt",
+      "expected_output": false,
+      "warnings": [
+        "Report filename is not declared by the adjacent gen_run.xml.",
+        "Report design differs from the adjacent run metadata top module."
+      ]
+    },
+    {
+      "source_path": "br_csa_4/impl_1/array_multiplier_methodology_drc_routed.rpt",
+      "expected_output": false,
+      "warnings": [
+        "Report filename is not declared by the adjacent gen_run.xml.",
+        "Report design differs from the adjacent run metadata top module."
+      ]
+    },
+    {
+      "source_path": "br_csa_4/impl_1/array_multiplier_power_routed.rpt",
+      "expected_output": false,
+      "warnings": [
+        "Vivado power confidence is low.",
+        "Reported junction temperature exceeds the report's maximum ambient temperature.",
+        "Report filename is not declared by the adjacent gen_run.xml.",
+        "Report design differs from the adjacent run metadata top module."
+      ]
+    },
+    {
+      "source_path": "br_csa_4/impl_1/array_multiplier_route_status.rpt",
+      "expected_output": false,
+      "warnings": [
+        "Report does not identify a design name.",
+        "Report filename is not declared by the adjacent gen_run.xml."
+      ]
+    },
+    {
+      "source_path": "br_csa_4/impl_1/array_multiplier_timing_summary_routed.rpt",
+      "expected_output": false,
+      "warnings": [
+        "No user-specified timing constraints; WNS/TNS are not available.",
+        "Report filename is not declared by the adjacent gen_run.xml.",
+        "Report design differs from the adjacent run metadata top module."
+      ]
+    },
+    {
+      "source_path": "br_csa_4/impl_1/array_multiplier_utilization_placed.rpt",
+      "expected_output": false,
+      "warnings": [
+        "Report filename is not declared by the adjacent gen_run.xml.",
+        "Report design differs from the adjacent run metadata top module."
+      ]
+    },
+    {
+      "source_path": "br_csa_4/synth_1/array_multiplier_utilization_synth.rpt",
+      "expected_output": false,
+      "warnings": [
+        "Report filename is not declared by the adjacent gen_run.xml.",
+        "Report design differs from the adjacent run metadata top module."
+      ]
+    },
+    {
+      "source_path": "br_csa_8/impl_1/array_multiplier_bus_skew_routed.rpt",
+      "expected_output": false,
+      "warnings": [
+        "Report filename is not declared by the adjacent gen_run.xml.",
+        "Report design differs from the adjacent run metadata top module."
+      ]
+    },
+    {
+      "source_path": "br_csa_8/impl_1/array_multiplier_clock_utilization_routed.rpt",
+      "expected_output": false,
+      "warnings": [
+        "Report filename is not declared by the adjacent gen_run.xml.",
+        "Report design differs from the adjacent run metadata top module."
+      ]
+    },
+    {
+      "source_path": "br_csa_8/impl_1/array_multiplier_control_sets_placed.rpt",
+      "expected_output": false,
+      "warnings": [
+        "Report filename is not declared by the adjacent gen_run.xml.",
+        "Report design differs from the adjacent run metadata top module."
+      ]
+    },
+    {
+      "source_path": "br_csa_8/impl_1/array_multiplier_drc_opted.rpt",
+      "expected_output": false,
+      "warnings": [
+        "Report filename is not declared by the adjacent gen_run.xml.",
+        "Report design differs from the adjacent run metadata top module."
+      ]
+    },
+    {
+      "source_path": "br_csa_8/impl_1/array_multiplier_drc_routed.rpt",
+      "expected_output": false,
+      "warnings": [
+        "Report filename is not declared by the adjacent gen_run.xml.",
+        "Report design differs from the adjacent run metadata top module."
+      ]
+    },
+    {
+      "source_path": "br_csa_8/impl_1/array_multiplier_io_placed.rpt",
+      "expected_output": false,
+      "warnings": [
+        "Report filename is not declared by the adjacent gen_run.xml.",
+        "Report design differs from the adjacent run metadata top module."
+      ]
+    },
+    {
+      "source_path": "br_csa_8/impl_1/array_multiplier_methodology_drc_routed.rpt",
+      "expected_output": false,
+      "warnings": [
+        "Report filename is not declared by the adjacent gen_run.xml.",
+        "Report design differs from the adjacent run metadata top module."
+      ]
+    },
+    {
+      "source_path": "br_csa_8/impl_1/array_multiplier_power_routed.rpt",
+      "expected_output": false,
+      "warnings": [
+        "Vivado power confidence is low.",
+        "Reported junction temperature exceeds the report's maximum ambient temperature.",
+        "Report filename is not declared by the adjacent gen_run.xml.",
+        "Report design differs from the adjacent run metadata top module."
+      ]
+    },
+    {
+      "source_path": "br_csa_8/impl_1/array_multiplier_route_status.rpt",
+      "expected_output": false,
+      "warnings": [
+        "Report does not identify a design name.",
+        "Report filename is not declared by the adjacent gen_run.xml."
+      ]
+    },
+    {
+      "source_path": "br_csa_8/impl_1/array_multiplier_timing_summary_routed.rpt",
+      "expected_output": false,
+      "warnings": [
+        "No user-specified timing constraints; WNS/TNS are not available.",
+        "Report filename is not declared by the adjacent gen_run.xml.",
+        "Report design differs from the adjacent run metadata top module."
+      ]
+    },
+    {
+      "source_path": "br_csa_8/impl_1/array_multiplier_utilization_placed.rpt",
+      "expected_output": false,
+      "warnings": [
+        "Report filename is not declared by the adjacent gen_run.xml.",
+        "Report design differs from the adjacent run metadata top module."
+      ]
+    },
+    {
+      "source_path": "br_csa_8/synth_1/array_multiplier_utilization_synth.rpt",
+      "expected_output": false,
+      "warnings": [
+        "Report filename is not declared by the adjacent gen_run.xml.",
+        "Report design differs from the adjacent run metadata top module."
+      ]
+    }
+  ],
+  "limitations": [
+    "Only placed LUT labels with a matching report, run metadata, design, device, and inference features are retained.",
+    "Timing and power values are not used in this dataset or model.",
+    "The verified records are individual Vivado runs; repeated runs are not independent physical designs."
+  ]
+}

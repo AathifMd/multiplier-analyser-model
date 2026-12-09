@@ -1,0 +1,256 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Fri Oct  9 00:26:10 2026
+# Process ID: 30036
+# Current directory: C:/Users/aathi/Documents/multidisciplinary2/multidisciplinary2.runs/synth_1
+# Command line: vivado.exe -log array_multiplier.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source array_multiplier.tcl
+# Log file: C:/Users/aathi/Documents/multidisciplinary2/multidisciplinary2.runs/synth_1/array_multiplier.vds
+# Journal file: C:/Users/aathi/Documents/multidisciplinary2/multidisciplinary2.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source array_multiplier.tcl -notrace
+Command: synth_design -top array_multiplier -part xc7a50tcpg236-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a50t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a50t'
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 15604 
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:01 ; elapsed = 00:00:02 . Memory (MB): peak = 431.109 ; gain = 98.242
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'array_multiplier' [C:/Users/aathi/Documents/multidisciplinary2/multidisciplinary2.srcs/sources_1/new/multipliers/am.sv:4]
+	Parameter WIDTH bound to: 4 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'ha' [C:/Users/aathi/Documents/multidisciplinary2/multidisciplinary2.srcs/sources_1/new/ha.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'ha' (1#1) [C:/Users/aathi/Documents/multidisciplinary2/multidisciplinary2.srcs/sources_1/new/ha.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'fa' [C:/Users/aathi/Documents/multidisciplinary2/multidisciplinary2.srcs/sources_1/new/fa.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'fa' (2#1) [C:/Users/aathi/Documents/multidisciplinary2/multidisciplinary2.srcs/sources_1/new/fa.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'ppg' [C:/Users/aathi/Documents/multidisciplinary2/multidisciplinary2.srcs/sources_1/new/multipliers/ppg.sv:3]
+	Parameter WIDTH bound to: 4 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'ppg' (3#1) [C:/Users/aathi/Documents/multidisciplinary2/multidisciplinary2.srcs/sources_1/new/multipliers/ppg.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'ksa8' [C:/Users/aathi/Documents/multidisciplinary2/multidisciplinary2.srcs/sources_1/new/adders/8/ksa8.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'ksa' [C:/Users/aathi/Documents/multidisciplinary2/multidisciplinary2.srcs/sources_1/new/adders/ksa.sv:1]
+	Parameter N bound to: 8 - type: integer 
+	Parameter LEVELS bound to: 3 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'black_cell' [C:/Users/aathi/Documents/multidisciplinary2/multidisciplinary2.srcs/sources_1/new/adders/bc.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'black_cell' (4#1) [C:/Users/aathi/Documents/multidisciplinary2/multidisciplinary2.srcs/sources_1/new/adders/bc.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'ksa' (5#1) [C:/Users/aathi/Documents/multidisciplinary2/multidisciplinary2.srcs/sources_1/new/adders/ksa.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'ksa8' (6#1) [C:/Users/aathi/Documents/multidisciplinary2/multidisciplinary2.srcs/sources_1/new/adders/8/ksa8.sv:1]
+WARNING: [Synth 8-350] instance 'FINAL_ADDER' of module 'ksa8' requires 5 connections, but only 4 given [C:/Users/aathi/Documents/multidisciplinary2/multidisciplinary2.srcs/sources_1/new/multipliers/am.sv:117]
+INFO: [Synth 8-6155] done synthesizing module 'array_multiplier' (7#1) [C:/Users/aathi/Documents/multidisciplinary2/multidisciplinary2.srcs/sources_1/new/multipliers/am.sv:4]
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 487.340 ; gain = 154.473
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 487.340 ; gain = 154.473
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a50tcpg236-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 487.340 ; gain = 154.473
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xc7a50tcpg236-1
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 487.340 ; gain = 154.473
+---------------------------------------------------------------------------------
+INFO: [Synth 8-223] decloning instance 'ARRAY_STAGE[1].ARRAY_FA[5].OTHER_BITS.F' (fa) to 'ARRAY_STAGE[1].ARRAY_FA[6].OTHER_BITS.F'
+INFO: [Synth 8-223] decloning instance 'ARRAY_STAGE[1].ARRAY_FA[5].OTHER_BITS.F' (fa) to 'ARRAY_STAGE[1].ARRAY_FA[7].OTHER_BITS.F'
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---XORs : 
+	   2 Input      8 Bit         XORs := 1     
+	   2 Input      1 Bit         XORs := 49    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+Hierarchical RTL Component report 
+Module ksa 
+Detailed RTL Component Info : 
++---XORs : 
+	   2 Input      8 Bit         XORs := 1     
+	   2 Input      1 Bit         XORs := 8     
+Module ha 
+Detailed RTL Component Info : 
++---XORs : 
+	   2 Input      1 Bit         XORs := 1     
+Module fa 
+Detailed RTL Component Info : 
++---XORs : 
+	   2 Input      1 Bit         XORs := 2     
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 120 (col length:60)
+BRAMs: 150 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+Warning: Parallel synthesis criteria is not met 
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:04 ; elapsed = 00:00:06 . Memory (MB): peak = 626.008 ; gain = 293.141
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 626.008 ; gain = 293.141
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 626.008 ; gain = 293.141
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:05 ; elapsed = 00:00:07 . Memory (MB): peak = 626.008 ; gain = 293.141
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:05 ; elapsed = 00:00:07 . Memory (MB): peak = 626.008 ; gain = 293.141
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:05 ; elapsed = 00:00:07 . Memory (MB): peak = 626.008 ; gain = 293.141
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:05 ; elapsed = 00:00:07 . Memory (MB): peak = 626.008 ; gain = 293.141
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:05 ; elapsed = 00:00:07 . Memory (MB): peak = 626.008 ; gain = 293.141
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:05 ; elapsed = 00:00:07 . Memory (MB): peak = 626.008 ; gain = 293.141
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-----+------+
+|      |Cell |Count |
++------+-----+------+
+|1     |LUT2 |     4|
+|2     |LUT4 |     5|
+|3     |LUT5 |     1|
+|4     |LUT6 |    10|
+|5     |IBUF |     8|
+|6     |OBUF |     8|
++------+-----+------+
+
+Report Instance Areas: 
++------+---------+-------+------+
+|      |Instance |Module |Cells |
++------+---------+-------+------+
+|1     |top      |       |    36|
++------+---------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:05 ; elapsed = 00:00:07 . Memory (MB): peak = 626.008 ; gain = 293.141
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:05 ; elapsed = 00:00:07 . Memory (MB): peak = 626.008 ; gain = 293.141
+Synthesis Optimization Complete : Time (s): cpu = 00:00:05 ; elapsed = 00:00:07 . Memory (MB): peak = 626.008 ; gain = 293.141
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 723.715 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Common 17-83] Releasing license: Synthesis
+23 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:08 ; elapsed = 00:00:11 . Memory (MB): peak = 723.715 ; gain = 403.887
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 723.715 ; gain = 0.000
+WARNING: [Constraints 18-5210] No constraints selected for write.
+Resolution: This message can indicate that there are no constraints for the design, or it can indicate that the used_in flags are set such that the constraints are ignored. This later case is used when running synth_design to not write synthesis constraints to the resulting checkpoint. Instead, project constraints are read when the synthesized design is opened.
+INFO: [Common 17-1381] The checkpoint 'C:/Users/aathi/Documents/multidisciplinary2/multidisciplinary2.runs/synth_1/array_multiplier.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file array_multiplier_utilization_synth.rpt -pb array_multiplier_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Fri Oct  9 00:26:26 2026...

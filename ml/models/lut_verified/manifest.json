@@ -1,0 +1,608 @@
+{
+  "model_version": 2,
+  "scikit_learn_version": "1.9.1",
+  "dataset_path": "C:\\Users\\aathi\\Desktop\\zentra\\zentra\\ml\\dataset\\lut_verified\\vlsi_metrics.csv",
+  "sample_count": 53,
+  "feature_columns": [
+    "architecture",
+    "adder_type",
+    "bit_width"
+  ],
+  "targets": {
+    "lut_placed": {
+      "status": "trained",
+      "target_column": "lut_placed",
+      "target_definition": "Slice LUTs Used in the Vivado fully placed utilization report",
+      "target_unit": "LUTs",
+      "selected_model": "random_forest",
+      "model_path": "C:\\Users\\aathi\\Desktop\\zentra\\zentra\\ml\\models\\lut_verified\\lut_placed_random_forest.joblib",
+      "eligible_samples": 53,
+      "distinct_groups": 19,
+      "train_samples": 43,
+      "test_samples": 10,
+      "train_groups": 15,
+      "test_groups": 4,
+      "group_overlap_count": 0,
+      "holdout_metrics": {
+        "mae": 1.2623500129500094,
+        "rmse": 1.8502098541263883,
+        "r2": 0.9957561285030417
+      },
+      "candidate_metrics": {
+        "random_forest": {
+          "mae": 1.2623500129500094,
+          "rmse": 1.8502098541263883,
+          "r2": 0.9957561285030417
+        },
+        "ridge": {
+          "mae": 5.7480939455449915,
+          "rmse": 6.305331678144693,
+          "r2": 0.9507125761536559
+        }
+      },
+      "evaluation": "single grouped 80/20 holdout; all widths and runs for each architecture/adder pair are kept in one split",
+      "supported_inputs": [
+        {
+          "architecture": "Array",
+          "adder_type": "CIA",
+          "bit_width": 4
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "CIA",
+          "bit_width": 8
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "CIA",
+          "bit_width": 16
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "CLA",
+          "bit_width": 4
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "CLA",
+          "bit_width": 8
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "CSA",
+          "bit_width": 4
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "CSA",
+          "bit_width": 8
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "CSA",
+          "bit_width": 16
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "CSKA",
+          "bit_width": 4
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "CSKA",
+          "bit_width": 8
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "CSKA",
+          "bit_width": 16
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "CSLA",
+          "bit_width": 4
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "CSUM",
+          "bit_width": 4
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "CSUM",
+          "bit_width": 8
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "CSUM",
+          "bit_width": 16
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "HCA",
+          "bit_width": 4
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "HCA",
+          "bit_width": 8
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "HCA",
+          "bit_width": 16
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "KSA",
+          "bit_width": 4
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "KSA",
+          "bit_width": 16
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "PPA",
+          "bit_width": 4
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "PPA",
+          "bit_width": 8
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "PPA",
+          "bit_width": 16
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "RCA",
+          "bit_width": 4
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "RCA",
+          "bit_width": 8
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "RCA",
+          "bit_width": 16
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "CIA",
+          "bit_width": 4
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "CIA",
+          "bit_width": 8
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "CIA",
+          "bit_width": 16
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "CLA",
+          "bit_width": 4
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "CLA",
+          "bit_width": 8
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "CSA",
+          "bit_width": 4
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "CSA",
+          "bit_width": 8
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "CSA",
+          "bit_width": 16
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "CSKA",
+          "bit_width": 4
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "CSKA",
+          "bit_width": 8
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "CSKA",
+          "bit_width": 16
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "CSLA",
+          "bit_width": 4
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "CSUM",
+          "bit_width": 4
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "CSUM",
+          "bit_width": 8
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "CSUM",
+          "bit_width": 16
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "HCA",
+          "bit_width": 4
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "HCA",
+          "bit_width": 8
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "HCA",
+          "bit_width": 16
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "KSA",
+          "bit_width": 4
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "KSA",
+          "bit_width": 8
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "KSA",
+          "bit_width": 16
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "RCA",
+          "bit_width": 4
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "RCA",
+          "bit_width": 8
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "RCA",
+          "bit_width": 16
+        }
+      ]
+    },
+    "data_path_delay_ns": {
+      "status": "unavailable",
+      "target_column": "data_path_delay_ns",
+      "target_definition": "Vivado routed timing-summary data path delay",
+      "target_unit": "ns",
+      "reason": "Training is disabled for this target in the LUT-only workflow.",
+      "eligible_samples": 0,
+      "distinct_groups": 0
+    },
+    "total_power_w": {
+      "status": "unavailable",
+      "target_column": "total_power_w",
+      "target_definition": "Vivado routed power report total on-chip power",
+      "target_unit": "W",
+      "reason": "Training is disabled for this target in the LUT-only workflow.",
+      "eligible_samples": 0,
+      "distinct_groups": 0
+    }
+  },
+  "models": {
+    "lut_placed": {
+      "status": "trained",
+      "target_column": "lut_placed",
+      "target_definition": "Slice LUTs Used in the Vivado fully placed utilization report",
+      "target_unit": "LUTs",
+      "selected_model": "random_forest",
+      "model_path": "C:\\Users\\aathi\\Desktop\\zentra\\zentra\\ml\\models\\lut_verified\\lut_placed_random_forest.joblib",
+      "eligible_samples": 53,
+      "distinct_groups": 19,
+      "train_samples": 43,
+      "test_samples": 10,
+      "train_groups": 15,
+      "test_groups": 4,
+      "group_overlap_count": 0,
+      "holdout_metrics": {
+        "mae": 1.2623500129500094,
+        "rmse": 1.8502098541263883,
+        "r2": 0.9957561285030417
+      },
+      "candidate_metrics": {
+        "random_forest": {
+          "mae": 1.2623500129500094,
+          "rmse": 1.8502098541263883,
+          "r2": 0.9957561285030417
+        },
+        "ridge": {
+          "mae": 5.7480939455449915,
+          "rmse": 6.305331678144693,
+          "r2": 0.9507125761536559
+        }
+      },
+      "evaluation": "single grouped 80/20 holdout; all widths and runs for each architecture/adder pair are kept in one split",
+      "supported_inputs": [
+        {
+          "architecture": "Array",
+          "adder_type": "CIA",
+          "bit_width": 4
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "CIA",
+          "bit_width": 8
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "CIA",
+          "bit_width": 16
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "CLA",
+          "bit_width": 4
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "CLA",
+          "bit_width": 8
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "CSA",
+          "bit_width": 4
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "CSA",
+          "bit_width": 8
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "CSA",
+          "bit_width": 16
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "CSKA",
+          "bit_width": 4
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "CSKA",
+          "bit_width": 8
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "CSKA",
+          "bit_width": 16
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "CSLA",
+          "bit_width": 4
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "CSUM",
+          "bit_width": 4
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "CSUM",
+          "bit_width": 8
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "CSUM",
+          "bit_width": 16
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "HCA",
+          "bit_width": 4
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "HCA",
+          "bit_width": 8
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "HCA",
+          "bit_width": 16
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "KSA",
+          "bit_width": 4
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "KSA",
+          "bit_width": 16
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "PPA",
+          "bit_width": 4
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "PPA",
+          "bit_width": 8
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "PPA",
+          "bit_width": 16
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "RCA",
+          "bit_width": 4
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "RCA",
+          "bit_width": 8
+        },
+        {
+          "architecture": "Array",
+          "adder_type": "RCA",
+          "bit_width": 16
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "CIA",
+          "bit_width": 4
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "CIA",
+          "bit_width": 8
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "CIA",
+          "bit_width": 16
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "CLA",
+          "bit_width": 4
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "CLA",
+          "bit_width": 8
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "CSA",
+          "bit_width": 4
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "CSA",
+          "bit_width": 8
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "CSA",
+          "bit_width": 16
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "CSKA",
+          "bit_width": 4
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "CSKA",
+          "bit_width": 8
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "CSKA",
+          "bit_width": 16
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "CSLA",
+          "bit_width": 4
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "CSUM",
+          "bit_width": 4
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "CSUM",
+          "bit_width": 8
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "CSUM",
+          "bit_width": 16
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "HCA",
+          "bit_width": 4
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "HCA",
+          "bit_width": 8
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "HCA",
+          "bit_width": 16
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "KSA",
+          "bit_width": 4
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "KSA",
+          "bit_width": 8
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "KSA",
+          "bit_width": 16
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "RCA",
+          "bit_width": 4
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "RCA",
+          "bit_width": 8
+        },
+        {
+          "architecture": "Braun",
+          "adder_type": "RCA",
+          "bit_width": 16
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "Predictions are supported only for observed architecture/adder/bit-width combinations.",
+    "Holdout metrics come from one grouped split and are not a guarantee of generalization.",
+    "This model build trains only targets with sufficient verified observations."
+  ]
+}

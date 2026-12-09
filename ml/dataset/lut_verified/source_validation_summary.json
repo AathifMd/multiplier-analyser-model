@@ -1,0 +1,1939 @@
+{
+  "dataset_path": "C:\\Users\\aathi\\Desktop\\zentra\\zentra\\ml\\dataset\\source_rebuild\\vlsi_metrics.csv",
+  "reports_dir": "C:\\Users\\aathi\\Desktop\\zentra\\zentra\\multidisciplinary2.runs",
+  "sample_count": 59,
+  "duplicate_key_count": 0,
+  "duplicate_keys": [],
+  "missing_value_counts": {
+    "adder_type": 3,
+    "bit_width": 5,
+    "bram_placed": 1,
+    "data_path_delay_ns": 59,
+    "dsp_placed": 1,
+    "dynamic_power_w": 1,
+    "lut_placed": 1,
+    "registers_placed": 1,
+    "static_power_w": 1,
+    "timing_tns_ns": 59,
+    "timing_wns_ns": 59,
+    "total_power_w": 1
+  },
+  "invalid_value_count": 0,
+  "invalid_values": [],
+  "feature_metadata_complete": false,
+  "validation_passed": true,
+  "records_missing_inference_features": 5,
+  "lut_source_verification": {
+    "verified_count": 53,
+    "unverified_count": 6,
+    "lut_value_match_count": 58,
+    "lut_value_mismatch_count": 0,
+    "records": [
+      {
+        "run_id": "am_cia_2",
+        "design_name": "array_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "am_cia_2/impl_1/array_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 3.0,
+        "report_lut_placed": 3.0,
+        "reason": null
+      },
+      {
+        "run_id": "am_cia_4",
+        "design_name": "array_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "am_cia_4/impl_1/array_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 16.0,
+        "report_lut_placed": 16.0,
+        "reason": null
+      },
+      {
+        "run_id": "am_cia_8",
+        "design_name": "array_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "am_cia_8/impl_1/array_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 79.0,
+        "report_lut_placed": 79.0,
+        "reason": null
+      },
+      {
+        "run_id": "am_cla_2",
+        "design_name": "array_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "am_cla_2/impl_1/array_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 3.0,
+        "report_lut_placed": 3.0,
+        "reason": null
+      },
+      {
+        "run_id": "am_cla_4",
+        "design_name": "array_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "am_cla_4/impl_1/array_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 16.0,
+        "report_lut_placed": 16.0,
+        "reason": null
+      },
+      {
+        "run_id": "am_cla_8",
+        "design_name": "array_multiplier",
+        "verified": false,
+        "lut_value_matches_report": true,
+        "report_path": "am_cla_8/impl_1/array_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 78.0,
+        "report_lut_placed": 78.0,
+        "reason": "bit_width is missing or ambiguous in source metadata"
+      },
+      {
+        "run_id": "am_csa_2",
+        "design_name": "array_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "am_csa_2/impl_1/array_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 2.0,
+        "report_lut_placed": 2.0,
+        "reason": null
+      },
+      {
+        "run_id": "am_csa_4",
+        "design_name": "array_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "am_csa_4/impl_1/array_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 11.0,
+        "report_lut_placed": 11.0,
+        "reason": null
+      },
+      {
+        "run_id": "am_csa_8",
+        "design_name": "array_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "am_csa_8/impl_1/array_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 71.0,
+        "report_lut_placed": 71.0,
+        "reason": null
+      },
+      {
+        "run_id": "am_cska_2",
+        "design_name": "array_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "am_cska_2/impl_1/array_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 3.0,
+        "report_lut_placed": 3.0,
+        "reason": null
+      },
+      {
+        "run_id": "am_cska_4",
+        "design_name": "array_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "am_cska_4/impl_1/array_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 16.0,
+        "report_lut_placed": 16.0,
+        "reason": null
+      },
+      {
+        "run_id": "am_cska_8",
+        "design_name": "array_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "am_cska_8/impl_1/array_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 79.0,
+        "report_lut_placed": 79.0,
+        "reason": null
+      },
+      {
+        "run_id": "am_csla_2",
+        "design_name": "array_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "am_csla_2/impl_1/array_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 3.0,
+        "report_lut_placed": 3.0,
+        "reason": null
+      },
+      {
+        "run_id": "am_csla_4",
+        "design_name": "array_multiplier",
+        "verified": false,
+        "lut_value_matches_report": true,
+        "report_path": "am_csla_4/impl_1/array_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 16.0,
+        "report_lut_placed": 16.0,
+        "reason": "adder_type is missing or ambiguous in source metadata"
+      },
+      {
+        "run_id": "am_csum_2",
+        "design_name": "array_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "am_csum_2/impl_1/array_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 3.0,
+        "report_lut_placed": 3.0,
+        "reason": null
+      },
+      {
+        "run_id": "am_csum_4",
+        "design_name": "array_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "am_csum_4/impl_1/array_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 16.0,
+        "report_lut_placed": 16.0,
+        "reason": null
+      },
+      {
+        "run_id": "am_csum_8",
+        "design_name": "array_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "am_csum_8/impl_1/array_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 79.0,
+        "report_lut_placed": 79.0,
+        "reason": null
+      },
+      {
+        "run_id": "am_hca_2",
+        "design_name": "array_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "am_hca_2/impl_1/array_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 2.0,
+        "report_lut_placed": 2.0,
+        "reason": null
+      },
+      {
+        "run_id": "am_hca_4",
+        "design_name": "array_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "am_hca_4/impl_1/array_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 13.0,
+        "report_lut_placed": 13.0,
+        "reason": null
+      },
+      {
+        "run_id": "am_hca_8",
+        "design_name": "array_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "am_hca_8/impl_1/array_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 100.0,
+        "report_lut_placed": 100.0,
+        "reason": null
+      },
+      {
+        "run_id": "am_ksa_2",
+        "design_name": "array_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "am_ksa_2/impl_1/array_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 3.0,
+        "report_lut_placed": 3.0,
+        "reason": null
+      },
+      {
+        "run_id": "am_ksa_4",
+        "design_name": "array_multiplier",
+        "verified": false,
+        "lut_value_matches_report": false,
+        "report_path": null,
+        "dataset_lut_placed": null,
+        "report_lut_placed": null,
+        "reason": "placed utilization report association is missing or ambiguous"
+      },
+      {
+        "run_id": "am_ksa_8",
+        "design_name": "array_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "am_ksa_8/impl_1/array_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 80.0,
+        "report_lut_placed": 80.0,
+        "reason": null
+      },
+      {
+        "run_id": "am_ppa_2",
+        "design_name": "array_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "am_ppa_2/impl_1/array_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 3.0,
+        "report_lut_placed": 3.0,
+        "reason": null
+      },
+      {
+        "run_id": "am_ppa_4",
+        "design_name": "array_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "am_ppa_4/impl_1/array_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 15.0,
+        "report_lut_placed": 15.0,
+        "reason": null
+      },
+      {
+        "run_id": "am_ppa_8",
+        "design_name": "array_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "am_ppa_8/impl_1/array_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 89.0,
+        "report_lut_placed": 89.0,
+        "reason": null
+      },
+      {
+        "run_id": "am_rca_2",
+        "design_name": "array_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "am_rca_2/impl_1/array_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 3.0,
+        "report_lut_placed": 3.0,
+        "reason": null
+      },
+      {
+        "run_id": "am_rca_4",
+        "design_name": "array_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "am_rca_4/impl_1/array_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 16.0,
+        "report_lut_placed": 16.0,
+        "reason": null
+      },
+      {
+        "run_id": "am_rca_8",
+        "design_name": "array_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "am_rca_8/impl_1/array_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 79.0,
+        "report_lut_placed": 79.0,
+        "reason": null
+      },
+      {
+        "run_id": "br_cia_2",
+        "design_name": "braun_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "br_cia_2/impl_1/braun_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 3.0,
+        "report_lut_placed": 3.0,
+        "reason": null
+      },
+      {
+        "run_id": "br_cia_4",
+        "design_name": "braun_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "br_cia_4/impl_1/braun_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 16.0,
+        "report_lut_placed": 16.0,
+        "reason": null
+      },
+      {
+        "run_id": "br_cia_8",
+        "design_name": "braun_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "br_cia_8/impl_1/braun_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 79.0,
+        "report_lut_placed": 79.0,
+        "reason": null
+      },
+      {
+        "run_id": "br_cla_2",
+        "design_name": "braun_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "br_cla_2/impl_1/braun_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 3.0,
+        "report_lut_placed": 3.0,
+        "reason": null
+      },
+      {
+        "run_id": "br_cla_4",
+        "design_name": "braun_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "br_cla_4/impl_1/braun_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 16.0,
+        "report_lut_placed": 16.0,
+        "reason": null
+      },
+      {
+        "run_id": "br_cla_8",
+        "design_name": "array_multiplier",
+        "verified": false,
+        "lut_value_matches_report": true,
+        "report_path": "br_cla_8/impl_1/array_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 78.0,
+        "report_lut_placed": 78.0,
+        "reason": "bit_width is missing or ambiguous in source metadata"
+      },
+      {
+        "run_id": "br_csa_2",
+        "design_name": "braun_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "br_csa_2/impl_1/braun_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 2.0,
+        "report_lut_placed": 2.0,
+        "reason": null
+      },
+      {
+        "run_id": "br_csa_4",
+        "design_name": "braun_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "br_csa_4/impl_1/braun_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 11.0,
+        "report_lut_placed": 11.0,
+        "reason": null
+      },
+      {
+        "run_id": "br_csa_8",
+        "design_name": "braun_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "br_csa_8/impl_1/braun_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 71.0,
+        "report_lut_placed": 71.0,
+        "reason": null
+      },
+      {
+        "run_id": "br_cska_2",
+        "design_name": "braun_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "br_cska_2/impl_1/braun_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 3.0,
+        "report_lut_placed": 3.0,
+        "reason": null
+      },
+      {
+        "run_id": "br_cska_4",
+        "design_name": "braun_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "br_cska_4/impl_1/braun_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 16.0,
+        "report_lut_placed": 16.0,
+        "reason": null
+      },
+      {
+        "run_id": "br_cska_8",
+        "design_name": "braun_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "br_cska_8/impl_1/braun_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 79.0,
+        "report_lut_placed": 79.0,
+        "reason": null
+      },
+      {
+        "run_id": "br_csla_2",
+        "design_name": "braun_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "br_csla_2/impl_1/braun_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 3.0,
+        "report_lut_placed": 3.0,
+        "reason": null
+      },
+      {
+        "run_id": "br_csla_4",
+        "design_name": "braun_multiplier",
+        "verified": false,
+        "lut_value_matches_report": true,
+        "report_path": "br_csla_4/impl_1/braun_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 16.0,
+        "report_lut_placed": 16.0,
+        "reason": "adder_type is missing or ambiguous in source metadata"
+      },
+      {
+        "run_id": "br_csla_8",
+        "design_name": "braun_multiplier",
+        "verified": false,
+        "lut_value_matches_report": true,
+        "report_path": "br_csla_8/impl_1/braun_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 77.0,
+        "report_lut_placed": 77.0,
+        "reason": "adder_type is missing or ambiguous in source metadata"
+      },
+      {
+        "run_id": "br_csum_2",
+        "design_name": "braun_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "br_csum_2/impl_1/braun_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 3.0,
+        "report_lut_placed": 3.0,
+        "reason": null
+      },
+      {
+        "run_id": "br_csum_4",
+        "design_name": "braun_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "br_csum_4/impl_1/braun_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 16.0,
+        "report_lut_placed": 16.0,
+        "reason": null
+      },
+      {
+        "run_id": "br_csum_8",
+        "design_name": "braun_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "br_csum_8/impl_1/braun_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 79.0,
+        "report_lut_placed": 79.0,
+        "reason": null
+      },
+      {
+        "run_id": "br_hca_2",
+        "design_name": "braun_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "br_hca_2/impl_1/braun_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 2.0,
+        "report_lut_placed": 2.0,
+        "reason": null
+      },
+      {
+        "run_id": "br_hca_4",
+        "design_name": "braun_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "br_hca_4/impl_1/braun_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 13.0,
+        "report_lut_placed": 13.0,
+        "reason": null
+      },
+      {
+        "run_id": "br_hca_8",
+        "design_name": "braun_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "br_hca_8/impl_1/braun_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 100.0,
+        "report_lut_placed": 100.0,
+        "reason": null
+      },
+      {
+        "run_id": "br_ksa_2",
+        "design_name": "braun_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "br_ksa_2/impl_1/braun_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 3.0,
+        "report_lut_placed": 3.0,
+        "reason": null
+      },
+      {
+        "run_id": "br_ksa_4",
+        "design_name": "braun_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "br_ksa_4/impl_1/braun_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 16.0,
+        "report_lut_placed": 16.0,
+        "reason": null
+      },
+      {
+        "run_id": "br_ksa_8",
+        "design_name": "braun_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "br_ksa_8/impl_1/braun_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 80.0,
+        "report_lut_placed": 80.0,
+        "reason": null
+      },
+      {
+        "run_id": "br_ppa_2",
+        "design_name": "array_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "br_ppa_2/impl_1/array_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 15.0,
+        "report_lut_placed": 15.0,
+        "reason": null
+      },
+      {
+        "run_id": "br_ppa_4",
+        "design_name": "array_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "br_ppa_4/impl_1/array_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 15.0,
+        "report_lut_placed": 15.0,
+        "reason": null
+      },
+      {
+        "run_id": "br_ppa_8",
+        "design_name": "array_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "br_ppa_8/impl_1/array_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 15.0,
+        "report_lut_placed": 15.0,
+        "reason": null
+      },
+      {
+        "run_id": "br_rca_2",
+        "design_name": "braun_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "br_rca_2/impl_1/braun_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 3.0,
+        "report_lut_placed": 3.0,
+        "reason": null
+      },
+      {
+        "run_id": "br_rca_4",
+        "design_name": "braun_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "br_rca_4/impl_1/braun_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 16.0,
+        "report_lut_placed": 16.0,
+        "reason": null
+      },
+      {
+        "run_id": "br_rca_8",
+        "design_name": "braun_multiplier",
+        "verified": true,
+        "lut_value_matches_report": true,
+        "report_path": "br_rca_8/impl_1/braun_multiplier_utilization_placed.rpt",
+        "dataset_lut_placed": 79.0,
+        "report_lut_placed": 79.0,
+        "reason": null
+      }
+    ]
+  },
+  "target_eligibility": {
+    "lut_placed": {
+      "eligible_count": 53,
+      "distinct_configuration_count": 50,
+      "eligible_records": [
+        {
+          "run_id": "am_cia_2",
+          "design_name": "array_multiplier"
+        },
+        {
+          "run_id": "am_cia_4",
+          "design_name": "array_multiplier"
+        },
+        {
+          "run_id": "am_cia_8",
+          "design_name": "array_multiplier"
+        },
+        {
+          "run_id": "am_cla_2",
+          "design_name": "array_multiplier"
+        },
+        {
+          "run_id": "am_cla_4",
+          "design_name": "array_multiplier"
+        },
+        {
+          "run_id": "am_csa_2",
+          "design_name": "array_multiplier"
+        },
+        {
+          "run_id": "am_csa_4",
+          "design_name": "array_multiplier"
+        },
+        {
+          "run_id": "am_csa_8",
+          "design_name": "array_multiplier"
+        },
+        {
+          "run_id": "am_cska_2",
+          "design_name": "array_multiplier"
+        },
+        {
+          "run_id": "am_cska_4",
+          "design_name": "array_multiplier"
+        },
+        {
+          "run_id": "am_cska_8",
+          "design_name": "array_multiplier"
+        },
+        {
+          "run_id": "am_csla_2",
+          "design_name": "array_multiplier"
+        },
+        {
+          "run_id": "am_csum_2",
+          "design_name": "array_multiplier"
+        },
+        {
+          "run_id": "am_csum_4",
+          "design_name": "array_multiplier"
+        },
+        {
+          "run_id": "am_csum_8",
+          "design_name": "array_multiplier"
+        },
+        {
+          "run_id": "am_hca_2",
+          "design_name": "array_multiplier"
+        },
+        {
+          "run_id": "am_hca_4",
+          "design_name": "array_multiplier"
+        },
+        {
+          "run_id": "am_hca_8",
+          "design_name": "array_multiplier"
+        },
+        {
+          "run_id": "am_ksa_2",
+          "design_name": "array_multiplier"
+        },
+        {
+          "run_id": "am_ksa_8",
+          "design_name": "array_multiplier"
+        },
+        {
+          "run_id": "am_ppa_2",
+          "design_name": "array_multiplier"
+        },
+        {
+          "run_id": "am_ppa_4",
+          "design_name": "array_multiplier"
+        },
+        {
+          "run_id": "am_ppa_8",
+          "design_name": "array_multiplier"
+        },
+        {
+          "run_id": "am_rca_2",
+          "design_name": "array_multiplier"
+        },
+        {
+          "run_id": "am_rca_4",
+          "design_name": "array_multiplier"
+        },
+        {
+          "run_id": "am_rca_8",
+          "design_name": "array_multiplier"
+        },
+        {
+          "run_id": "br_cia_2",
+          "design_name": "braun_multiplier"
+        },
+        {
+          "run_id": "br_cia_4",
+          "design_name": "braun_multiplier"
+        },
+        {
+          "run_id": "br_cia_8",
+          "design_name": "braun_multiplier"
+        },
+        {
+          "run_id": "br_cla_2",
+          "design_name": "braun_multiplier"
+        },
+        {
+          "run_id": "br_cla_4",
+          "design_name": "braun_multiplier"
+        },
+        {
+          "run_id": "br_csa_2",
+          "design_name": "braun_multiplier"
+        },
+        {
+          "run_id": "br_csa_4",
+          "design_name": "braun_multiplier"
+        },
+        {
+          "run_id": "br_csa_8",
+          "design_name": "braun_multiplier"
+        },
+        {
+          "run_id": "br_cska_2",
+          "design_name": "braun_multiplier"
+        },
+        {
+          "run_id": "br_cska_4",
+          "design_name": "braun_multiplier"
+        },
+        {
+          "run_id": "br_cska_8",
+          "design_name": "braun_multiplier"
+        },
+        {
+          "run_id": "br_csla_2",
+          "design_name": "braun_multiplier"
+        },
+        {
+          "run_id": "br_csum_2",
+          "design_name": "braun_multiplier"
+        },
+        {
+          "run_id": "br_csum_4",
+          "design_name": "braun_multiplier"
+        },
+        {
+          "run_id": "br_csum_8",
+          "design_name": "braun_multiplier"
+        },
+        {
+          "run_id": "br_hca_2",
+          "design_name": "braun_multiplier"
+        },
+        {
+          "run_id": "br_hca_4",
+          "design_name": "braun_multiplier"
+        },
+        {
+          "run_id": "br_hca_8",
+          "design_name": "braun_multiplier"
+        },
+        {
+          "run_id": "br_ksa_2",
+          "design_name": "braun_multiplier"
+        },
+        {
+          "run_id": "br_ksa_4",
+          "design_name": "braun_multiplier"
+        },
+        {
+          "run_id": "br_ksa_8",
+          "design_name": "braun_multiplier"
+        },
+        {
+          "run_id": "br_ppa_2",
+          "design_name": "array_multiplier"
+        },
+        {
+          "run_id": "br_ppa_4",
+          "design_name": "array_multiplier"
+        },
+        {
+          "run_id": "br_ppa_8",
+          "design_name": "array_multiplier"
+        },
+        {
+          "run_id": "br_rca_2",
+          "design_name": "braun_multiplier"
+        },
+        {
+          "run_id": "br_rca_4",
+          "design_name": "braun_multiplier"
+        },
+        {
+          "run_id": "br_rca_8",
+          "design_name": "braun_multiplier"
+        }
+      ],
+      "records": [
+        {
+          "run_id": "am_cia_2",
+          "design_name": "array_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "am_cia_4",
+          "design_name": "array_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "am_cia_8",
+          "design_name": "array_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "am_cla_2",
+          "design_name": "array_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "am_cla_4",
+          "design_name": "array_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "am_cla_8",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "required inference features are missing"
+        },
+        {
+          "run_id": "am_csa_2",
+          "design_name": "array_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "am_csa_4",
+          "design_name": "array_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "am_csa_8",
+          "design_name": "array_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "am_cska_2",
+          "design_name": "array_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "am_cska_4",
+          "design_name": "array_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "am_cska_8",
+          "design_name": "array_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "am_csla_2",
+          "design_name": "array_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "am_csla_4",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "required inference features are missing"
+        },
+        {
+          "run_id": "am_csum_2",
+          "design_name": "array_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "am_csum_4",
+          "design_name": "array_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "am_csum_8",
+          "design_name": "array_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "am_hca_2",
+          "design_name": "array_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "am_hca_4",
+          "design_name": "array_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "am_hca_8",
+          "design_name": "array_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "am_ksa_2",
+          "design_name": "array_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "am_ksa_4",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "am_ksa_8",
+          "design_name": "array_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "am_ppa_2",
+          "design_name": "array_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "am_ppa_4",
+          "design_name": "array_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "am_ppa_8",
+          "design_name": "array_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "am_rca_2",
+          "design_name": "array_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "am_rca_4",
+          "design_name": "array_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "am_rca_8",
+          "design_name": "array_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "br_cia_2",
+          "design_name": "braun_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "br_cia_4",
+          "design_name": "braun_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "br_cia_8",
+          "design_name": "braun_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "br_cla_2",
+          "design_name": "braun_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "br_cla_4",
+          "design_name": "braun_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "br_cla_8",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "required inference features are missing"
+        },
+        {
+          "run_id": "br_csa_2",
+          "design_name": "braun_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "br_csa_4",
+          "design_name": "braun_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "br_csa_8",
+          "design_name": "braun_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "br_cska_2",
+          "design_name": "braun_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "br_cska_4",
+          "design_name": "braun_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "br_cska_8",
+          "design_name": "braun_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "br_csla_2",
+          "design_name": "braun_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "br_csla_4",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "required inference features are missing"
+        },
+        {
+          "run_id": "br_csla_8",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "required inference features are missing"
+        },
+        {
+          "run_id": "br_csum_2",
+          "design_name": "braun_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "br_csum_4",
+          "design_name": "braun_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "br_csum_8",
+          "design_name": "braun_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "br_hca_2",
+          "design_name": "braun_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "br_hca_4",
+          "design_name": "braun_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "br_hca_8",
+          "design_name": "braun_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "br_ksa_2",
+          "design_name": "braun_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "br_ksa_4",
+          "design_name": "braun_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "br_ksa_8",
+          "design_name": "braun_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "br_ppa_2",
+          "design_name": "array_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "br_ppa_4",
+          "design_name": "array_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "br_ppa_8",
+          "design_name": "array_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "br_rca_2",
+          "design_name": "braun_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "br_rca_4",
+          "design_name": "braun_multiplier",
+          "eligible": true,
+          "reason": null
+        },
+        {
+          "run_id": "br_rca_8",
+          "design_name": "braun_multiplier",
+          "eligible": true,
+          "reason": null
+        }
+      ],
+      "ineligible_reasons": {
+        "required inference features are missing": 5,
+        "target value is missing or invalid": 1
+      }
+    },
+    "data_path_delay_ns": {
+      "eligible_count": 0,
+      "distinct_configuration_count": 0,
+      "eligible_records": [],
+      "records": [
+        {
+          "run_id": "am_cia_2",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "am_cia_4",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "am_cia_8",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "am_cla_2",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "am_cla_4",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "am_cla_8",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "am_csa_2",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "am_csa_4",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "am_csa_8",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "am_cska_2",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "am_cska_4",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "am_cska_8",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "am_csla_2",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "am_csla_4",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "am_csum_2",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "am_csum_4",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "am_csum_8",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "am_hca_2",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "am_hca_4",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "am_hca_8",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "am_ksa_2",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "am_ksa_4",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "am_ksa_8",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "am_ppa_2",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "am_ppa_4",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "am_ppa_8",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "am_rca_2",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "am_rca_4",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "am_rca_8",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "br_cia_2",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "br_cia_4",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "br_cia_8",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "br_cla_2",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "br_cla_4",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "br_cla_8",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "br_csa_2",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "br_csa_4",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "br_csa_8",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "br_cska_2",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "br_cska_4",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "br_cska_8",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "br_csla_2",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "br_csla_4",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "br_csla_8",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "br_csum_2",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "br_csum_4",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "br_csum_8",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "br_hca_2",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "br_hca_4",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "br_hca_8",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "br_ksa_2",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "br_ksa_4",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "br_ksa_8",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "br_ppa_2",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "br_ppa_4",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "br_ppa_8",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "br_rca_2",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "br_rca_4",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "br_rca_8",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        }
+      ],
+      "ineligible_reasons": {
+        "target value is missing or invalid": 59
+      }
+    },
+    "total_power_w": {
+      "eligible_count": 0,
+      "distinct_configuration_count": 0,
+      "eligible_records": [],
+      "records": [
+        {
+          "run_id": "am_cia_2",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "am_cia_4",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "am_cia_8",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "am_cla_2",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "am_cla_4",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "am_cla_8",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "am_csa_2",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "am_csa_4",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "am_csa_8",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "am_cska_2",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "am_cska_4",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "am_cska_8",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "am_csla_2",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "am_csla_4",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "am_csum_2",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "am_csum_4",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "am_csum_8",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "am_hca_2",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "am_hca_4",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "am_hca_8",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "am_ksa_2",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "am_ksa_4",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "target value is missing or invalid"
+        },
+        {
+          "run_id": "am_ksa_8",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "am_ppa_2",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "am_ppa_4",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "am_ppa_8",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "am_rca_2",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "am_rca_4",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "am_rca_8",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "br_cia_2",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "br_cia_4",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "br_cia_8",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "br_cla_2",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "br_cla_4",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "br_cla_8",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "br_csa_2",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "br_csa_4",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "br_csa_8",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "br_cska_2",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "br_cska_4",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "br_cska_8",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "br_csla_2",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "br_csla_4",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "br_csla_8",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "br_csum_2",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "br_csum_4",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "br_csum_8",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "br_hca_2",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "br_hca_4",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "br_hca_8",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "br_ksa_2",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "br_ksa_4",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "br_ksa_8",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "br_ppa_2",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "br_ppa_4",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "br_ppa_8",
+          "design_name": "array_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "br_rca_2",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "br_rca_4",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        },
+        {
+          "run_id": "br_rca_8",
+          "design_name": "braun_multiplier",
+          "eligible": false,
+          "reason": "power report confidence is not high"
+        }
+      ],
+      "ineligible_reasons": {
+        "power report confidence is not high": 58,
+        "target value is missing or invalid": 1
+      }
+    }
+  },
+  "limitations": [
+    "Rows missing architecture, adder, or width metadata remain in the audited CSV but are excluded from model eligibility.",
+    "Eligibility is assessed independently for each target; missing timing and low-confidence power do not disqualify a source-verified LUT label.",
+    "Outlier review should be performed before extrapolating beyond observed configurations.",
+    "A single consolidated record per run/design is not an independent repeated measurement."
+  ]
+}
